@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathan Spiers Portfolio</title>
+<script>
+  let t; try { t = localStorage.getItem("theme"); } catch {}
+  document.documentElement.dataset.theme = t || "light";
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..800;1,100..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+<aside id="sidebar"></aside>
+<main>
+<header class="hero">
+  <canvas data-shader="shaders/header.frag" aria-hidden="true"></canvas>
+  <h1>Nathan Spiers</h1>
+</header>
+<p class="subheader">As an artist, I’m interested in imposing a surreal vision on the real world, combining a variety of sources and inspirations with the digital power to make fake seem real. When creating new work, I place a heavy emphasis on memory, pop folklore, and a capacity to experiment. With every project, I create the opportunity to learn something new.Technical artist building shaders, tools and rigs.</p>
+<div class="content">
+  <!-- Sizes: s4, s5, s7, s8, s12 (out of 12 columns). To use an image, swap the "art" div for <img src="images/file.jpg" alt=""> -->
+  <div class="mosaic">
+    <a class="card s8" href="project-shader.html"><div class="art sphere"></div><span>Water shader</span></a>
+    <a class="card s4" href="project-tool.html"><div class="art uv"></div><span>Asset export tool</span></a>
+    <a class="card s5" href="project-rig.html"><div class="art wire"></div><span>Creature rig</span></a>
+    <div class="text s7"><h3>About me</h3><p>
+    In my education, I graduated with a BA in Art from St. Edward’s University in 2025, with high honors. I was project manager on the 2025 senior exhibition where I planned and spearheaded a myriad of exhibits of our graduating class including digital, animation, paintings and performance art. The exhibition was ahead of schedule.
+
+    My experience has consisted of working with professional artists for the past 3 years, setup and planning of many more exhibitions in my capacity as Gallery Assistant, and some graphics design and 3D development as a freelance artist. I have some production experience as well, having prepared and applied vehicle graphics as a production assistant for creepy goat graphics.
+</p></div>
+  </div>
+  <h2>Toolkit and contact</h2>
+  <div class="mosaic">
+    <div class="text s7"><dl class="spec"><dt>Engines</dt><dd>Unreal, Unity</dd><dt>DCC</dt><dd>Maya, Blender, Houdini</dd><dt>Code</dt><dd>HLSL, GLSL, Python</dd></dl></div>
+    <div class="solid s5"><a href="https://github.com/">GitHub</a><a href="https://www.artstation.com/">ArtStation</a><a href="mailto:you@example.com">Email me</a></div>
+  </div>
+  <p class="ack">Acknowledgements: this site was built with help from Claude, an AI model made by Anthropic. Additional thanks to [names, tutorials or asset sources].</p>
+</div>
+</main>
+</div>
+<script src="site.js"></script>
+<script src="shader.js"></script>
+</body>
+</html>

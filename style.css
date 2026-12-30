@@ -1,0 +1,82 @@
+/* Colors: keep six-digit hex, the header shader reads --bg and --accent */
+:root{--bg:#ffffff;--panel:#f6f4f4;--ink:#181516;--muted:#5e5758;--line:#dcd7d7;--accent:#943f49;--hot:#a3524a;color-scheme:light}
+:root[data-theme="dark"]{--bg:#121212;--panel:#1c1c1c;--ink:#eeeeee;--muted:#adadad;--line:#363636;--accent:#cf8189;--hot:#cc8a80;color-scheme:dark}
+/* Page margins: --side is the space left and right, --page-width caps the width */
+:root{--side:3rem;--page-width:90rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Archivo",system-ui,sans-serif}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1;margin:0 0 .75rem}
+h1{font-size:clamp(2.5rem,7.5vw,6.5rem);letter-spacing:-.03em;overflow-wrap:anywhere}
+h2{font-size:clamp(1.6rem,3vw,2.5rem)}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.layout{display:grid;grid-template-columns:16rem minmax(0,1fr);min-height:100vh}
+
+/* Sidebar, styled like a scene outliner */
+#sidebar{background:var(--panel);border-right:1px solid var(--line);position:sticky;top:0;height:100vh;overflow-y:auto;padding:1.5rem 1rem}
+#sidebar a{display:block;color:var(--ink);text-decoration:none;padding:.3rem .6rem}
+#sidebar a:hover{background:var(--bg)}
+#sidebar a[aria-current]{background:var(--accent);color:var(--bg)}
+#sidebar .name{font-stretch:125%;font-weight:800;font-size:1.15rem;margin-bottom:1.5rem}
+summary{cursor:pointer;font-weight:700;padding:.4rem .6rem}
+summary::marker{color:var(--hot)}
+details a{margin-left:.9rem;border-left:1px solid var(--line)}
+button{border-radius:0;font:inherit;background:none;color:var(--ink);border:1px solid var(--line);padding:.4rem .8rem;cursor:pointer;margin-top:1.5rem}
+#menu-btn{display:none}
+
+/* Header: change 33vh to make it taller or shorter */
+.hero{position:relative;height:33vh;min-height:11rem;overflow:hidden;border-bottom:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:0 1rem}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero h1{position:relative;margin:0;font-size:clamp(2.25rem,6vw,5rem);text-shadow:0 0 .2em var(--bg),0 0 .5em var(--bg);pointer-events:none}
+.subheader{text-align:left;font-size:1.25rem;max-width:var(--page-width);margin:0 auto;padding:2.5rem var(--side) 0}
+
+/* Theme button pinned to the bottom of the sidebar */
+#sidebar{display:flex;flex-direction:column}
+#nav{flex:1;display:flex;flex-direction:column}
+#theme-btn{margin-top:auto;flex-shrink:0}
+
+/* Page sections and mosaic */
+.content{padding:2.5rem var(--side);max-width:var(--page-width);margin:auto}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem;margin-bottom:5rem}
+.s4{grid-column:span 4}.s5{grid-column:span 5}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.card{display:flex;flex-direction:column;color:var(--ink);text-decoration:none}
+.card .art,.card img{display:block;flex:1 0 18rem;width:100%;min-height:0;object-fit:cover;transition:opacity .2s}
+a.card:hover .art,a.card:hover img{opacity:.82}
+.card span{padding-top:.5rem;text-align:center;font-style:italic}
+/* Placeholder art: delete once you use real images */
+.sphere{background:radial-gradient(circle at 42% 36%,#fff 0,#cf8189 8%,#943f49 24%,#121212 40%,transparent 41%),#e6d6d6}
+.uv{background:linear-gradient(135deg,#cc8a8099,#943f4999),repeating-conic-gradient(#fff 0 25%,#777 0 50%) 0 0/4rem 4rem}
+.wire{background:linear-gradient(#cf8189 1px,transparent 1px) 0 0/2rem 2rem,linear-gradient(90deg,#cf8189 1px,transparent 1px) 0 0/2rem 2rem,#121212}
+.text{background:var(--panel);padding:2rem}
+.solid{background:var(--accent);color:var(--bg);padding:2rem}
+.solid a{color:inherit;display:block;font-size:1.4rem;font-weight:700;padding:.3rem 0}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.5rem;margin:0}
+.spec dt{color:var(--muted)}.spec dd{margin:0}
+
+@media(max-width:70rem){.mosaic>*{grid-column:span 6}.mosaic>.s8,.mosaic>.s12{grid-column:span 12}}
+@media(max-width:45rem){
+ .layout{display:block}
+ #sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:1rem}
+ #sidebar .name{margin:0}
+ #menu-btn{display:inline-block;align-self:flex-start;margin:.5rem 0 0}
+ #nav:not(.open){display:none}
+ .mosaic>*,.mosaic>.s8,.mosaic>.s12{grid-column:span 12}
+ :root{--side:1.25rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .art,.card img{transition:none}}
+
+/* White sidebar in light mode */
+:root:not([data-theme="dark"]) #sidebar{background:var(--bg)}
+:root:not([data-theme="dark"]) #sidebar a:not([aria-current]):hover{background:var(--panel)}
+
+/* Live shader demo and code viewer */
+.mosaic>*{min-width:0}
+.demo canvas{display:block;width:100%;height:26rem}
+.demo figcaption{padding-top:.5rem;text-align:center;font-style:italic}
+.code{background:var(--panel)}
+.code pre{margin:0;padding:1rem;max-height:30rem;overflow:auto;font:.9rem/1.5 ui-monospace,Consolas,monospace;tab-size:2}
+
+/* Acknowledgements line */
+.ack{font-style:italic;font-size:.9rem;color:var(--muted);margin:0}
+.mosaic:has(+ .ack){margin-bottom:1rem}
