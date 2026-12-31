@@ -27,7 +27,7 @@ const MENU = {
   "Shaders": 
   [
     // ["Water shader", "project-shader.html"], 
-    ["Digital Image Shader Projects", "projects/digital image shaders.html"],
+    ["Digital Image Shader Projects", "projects/digital image shaders/index.html"],
     ["Spiral Dither", "https://people.tamu.edu/~nspiders/viza654/pr05/index.html"]
   ],
   "Research": 
