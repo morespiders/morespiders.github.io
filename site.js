@@ -8,7 +8,7 @@ const MENU = {
     ["empty owl", "projects/empty owl/index.html"],
     ["bedbugs", "projects/bedbugs/index.html"],
     ["land of the squids", "projects/land of the squids/index.html"],
-    ["noisemakers", "projects/noisemakers/index.html"],
+    ["white noise", "projects/noisemakers/index.html"],
     ["low water crossing", "projects/low water crossing/index.html"],
     ["twisted porcelain series", "projects/twisted porcelain/index.html"]
   ],
@@ -22,7 +22,8 @@ const MENU = {
   ],
   "Photography": 
   [
-    ["apocalypse photo tours", "projects/apocalypse photo tours/index.html"]
+    ["apocalypse photo tours", "projects/apocalypse photo tours/index.html"],
+    ["gestalt", "projects/gestalt/index.html"]
   ],
   "Shaders": 
   [
