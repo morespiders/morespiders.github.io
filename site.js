@@ -6,20 +6,40 @@ const MENU = {
     ["nerve eater salamander", "projects/nerve eater salamander/index.html"],
     ["the book club", "projects/the book club/index.html"], 
     ["empty owl", "projects/empty owl/index.html"],
-    ["bedbugs", "projects/bedbugs/index.html"]
+    ["bedbugs", "projects/bedbugs/index.html"],
+    ["land of the squids", "projects/land of the squids/index.html"],
+    ["noisemakers", "projects/noisemakers/index.html"],
+    ["low water crossing", "projects/low water crossing/index.html"],
+    ["twisted porcelain series", "projects/twisted porcelain/index.html"]
   ],
   "Games":
   [
-    ["One Step off the Pier", "projects/nerve eater salamander/index.html"]
+    ["One Step off the Pier", "projects/one step off the pier/index.html"]
   ],
-  "Illustration": [["nerve eater salamander", "projects/nerve eater salamander/index.html"]],
-  "Photography": [["apocalypse photo tours", "projects/nerve eater salamander/index.html"]],
-  "Shaders": [["Water shader", "project-shader.html"], ["Spiral Dither", "https://people.tamu.edu/~nspiders/viza654/pr05/index.html"]],
+  "Illustration": 
+  [
+    ["nerve eater salamander", "projects/nerve eater salamander/index.html"]
+  ],
+  "Photography": 
+  [
+    ["apocalypse photo tours", "projects/apocalypse photo tours/index.html"]
+  ],
+  "Shaders": 
+  [
+    // ["Water shader", "project-shader.html"], 
+    ["Digital Image Shader Projects", "projects/digital image shaders.html"],
+    ["Spiral Dither", "https://people.tamu.edu/~nspiders/viza654/pr05/index.html"]
+  ],
   "Research": 
   [
     ["3DGS for Simulation Performance", "projects/nerve eater salamander/index.html"]
   ],
-  "Tools": [["Asset export tool", "project-tool.html"]]
+  "Tools": 
+  [
+    ["Spherical Render Export", "projects/sphere render export/index.html"],
+    ["bird draw", "projects/bird draw/index.html"],
+    ["Doodle Scatter", "projects/doodle scatter/index.html"]
+  ]
   
 };
 

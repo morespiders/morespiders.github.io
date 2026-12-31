@@ -41,7 +41,7 @@ button{border-radius:0;font:inherit;background:none;color:var(--ink);border:1px 
 /* Page sections and mosaic */
 .content{padding:2.5rem var(--side);max-width:var(--page-width);margin:auto}
 .mosaic{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem;margin-bottom:5rem}
-.s4{grid-column:span 4}.s5{grid-column:span 5}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
 .card{display:flex;flex-direction:column;color:var(--ink);text-decoration:none}
 .card .art,.card img{display:block;flex:1 0 18rem;width:100%;min-height:0;object-fit:cover;transition:opacity .2s}
 a.card:hover .art,a.card:hover img{opacity:.82}
@@ -96,7 +96,7 @@ h1, h2, h3 {letter-spacing:-.01em}
 .code pre {font-size:1rem}
 
 /* Larger sidebar and titles */
-#sidebar {font-size:1.3rem}
-#sidebar .name {font-size:1.6rem}
+#sidebar {font-size:1.1rem}
+#sidebar .name {font-size:1.7rem}
 .hero h1 {font-size:clamp(2.75rem, 7vw, 6rem)}
 .content h1 {font-size:clamp(3rem, 8.5vw, 7.5rem)}
