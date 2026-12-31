@@ -80,3 +80,10 @@ themeBtn.onclick = () => {
 const menuBtn = document.getElementById("menu-btn");
 menuBtn.onclick = () =>
   menuBtn.setAttribute("aria-expanded", document.getElementById("nav").classList.toggle("open"));
+
+// Play videos only while their card is hovered
+document.querySelectorAll("video.hover-play").forEach(video => {
+  const card = video.closest(".card");
+  card.addEventListener("pointerenter", () => video.play().catch(() => {}));
+  card.addEventListener("pointerleave", () => video.pause());
+});
