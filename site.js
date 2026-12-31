@@ -3,13 +3,14 @@ const NAME = "Nathan Spiers";
 const MENU = {
   "Creatures": 
   [
-    ["nerve eater salamander", "projects/nerve eater salamander/index.html"],
-    ["the book club", "projects/the book club/index.html"], 
-    ["empty owl", "projects/empty owl/index.html"],
     ["bedbugs", "projects/bedbugs/index.html"],
+    ["bug zapper", "projects/bug zapper/index.html"],
+    ["nerve eater salamander", "projects/nerve eater salamander/index.html"],
+    ["empty owl", "projects/empty owl/index.html"],
     ["land of the squids", "projects/land of the squids/index.html"],
     ["white noise", "projects/noisemakers/index.html"],
     ["low water crossing", "projects/low water crossing/index.html"],
+    ["the book club", "projects/the book club/index.html"], 
     ["twisted porcelain series", "projects/twisted porcelain/index.html"]
   ],
   "Games":
@@ -33,7 +34,7 @@ const MENU = {
   ],
   "Research": 
   [
-    ["3DGS for Simulation Performance", "projects/nerve eater salamander/index.html"]
+    ["3DGS for Simulation Performance", "projects/3DGS simulation performance/index.html"]
   ],
   "Tools": 
   [
