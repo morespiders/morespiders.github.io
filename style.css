@@ -80,3 +80,6 @@ a.card:hover .art,a.card:hover img{opacity:.82}
 /* Acknowledgements line */
 .ack{font-style:italic;font-size:.9rem;color:var(--muted);margin:0}
 .mosaic:has(+ .ack){margin-bottom:1rem}
+
+/* Image keeps its own proportions: the tile width sets the height */
+.card.natural img{flex:none;height:auto}

@@ -3,19 +3,26 @@ const NAME = "Nathan Spiers";
 const MENU = {
   "Shaders": [["Water shader", "project-shader.html"], ["Spiral Dither", "https://people.tamu.edu/~nspiders/viza654/pr05/index.html"]],
   "Tools": [["Asset export tool", "project-tool.html"]],
-  "Rigging": [["Creature rig", "project-rig.html"]]
+  "Rigging": [["Creature rig", "project-rig.html"]],
+  "Creatures": [["the book club", "projects/the book club/index.html"]]
 };
 
-const here = location.pathname.split("/").pop() || "index.html";
-const link = ([title, file]) =>
-  `<a href="${file}"${file === here ? ' aria-current="page"' : ""}>${title}</a>`;
+const base = new URL(".", document.currentScript.src);
+const clean = path => path.replace(/index\.html$/, "");
+const isHere = ([, file]) => clean(new URL(file, base).pathname) === clean(location.pathname);
+const link = item => {
+  const [title, file] = item;
+  const extra = file.startsWith("http") ? ' target="_blank" rel="noopener"'
+    : isHere(item) ? ' aria-current="page"' : "";
+  return `<a href="${new URL(file, base)}"${extra}>${title}</a>`;
+};
 
 document.getElementById("sidebar").innerHTML = `
-  <a class="name" href="index.html">${NAME}</a>
+  <a class="name" href="${base}index.html">${NAME}</a>
   <button id="menu-btn" aria-expanded="false">Menu</button>
   <nav id="nav">
     ${Object.entries(MENU).map(([group, items]) => `
-      <details${items.some(i => i[1] === here) ? " open" : ""}>
+      <details${items.some(isHere) ? " open" : ""}>
         <summary>${group}</summary>${items.map(link).join("")}
       </details>`).join("")}
     <button id="theme-btn"></button>
