@@ -18,7 +18,7 @@ const MENU = {
   ],
   "Illustration": 
   [
-    ["nerve eater salamander", "projects/nerve eater salamander/index.html"]
+    ["Cities and Signs: Hypatia", "projects/hypatia/index.html"]
   ],
   "Photography": 
   [
