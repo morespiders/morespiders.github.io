@@ -1,10 +1,26 @@
 // EDIT THIS: your name and projects. Each project is [title, file].
 const NAME = "Nathan Spiers";
 const MENU = {
+  "Creatures": 
+  [
+    ["nerve eater salamander", "projects/nerve eater salamander/index.html"],
+    ["the book club", "projects/the book club/index.html"], 
+    ["empty owl", "projects/empty owl/index.html"],
+    ["bedbugs", "projects/bedbugs/index.html"]
+  ],
+  "Games":
+  [
+    ["One Step off the Pier", "projects/nerve eater salamander/index.html"]
+  ],
+  "Illustration": [["nerve eater salamander", "projects/nerve eater salamander/index.html"]],
+  "Photography": [["apocalypse photo tours", "projects/nerve eater salamander/index.html"]],
   "Shaders": [["Water shader", "project-shader.html"], ["Spiral Dither", "https://people.tamu.edu/~nspiders/viza654/pr05/index.html"]],
-  "Tools": [["Asset export tool", "project-tool.html"]],
-  "Rigging": [["Creature rig", "project-rig.html"]],
-  "Creatures": [["the book club", "projects/the book club/index.html"]]
+  "Research": 
+  [
+    ["3DGS for Simulation Performance", "projects/nerve eater salamander/index.html"]
+  ],
+  "Tools": [["Asset export tool", "project-tool.html"]]
+  
 };
 
 const base = new URL(".", document.currentScript.src);

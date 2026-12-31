@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
 /* Colors: keep six-digit hex, the header shader reads --bg and --accent */
 :root{--bg:#ffffff;--panel:#f6f4f4;--ink:#181516;--muted:#5e5758;--line:#dcd7d7;--accent:#943f49;--hot:#a3524a;color-scheme:light}
 :root[data-theme="dark"]{--bg:#121212;--panel:#1c1c1c;--ink:#eeeeee;--muted:#adadad;--line:#363636;--accent:#cf8189;--hot:#cc8a80;color-scheme:dark}
@@ -83,3 +85,18 @@ a.card:hover .art,a.card:hover img{opacity:.82}
 
 /* Image keeps its own proportions: the tile width sets the height */
 .card.natural img{flex:none;height:auto}
+
+.card video{display:block;flex:1 0 18rem;width:100%;min-height:0;object-fit:cover}
+.card.natural video{flex:none;height:auto}
+
+/* Code-style font */
+body, h1, h2, h3, .code pre {font-family:"Ubuntu Mono", ui-monospace, monospace}
+body {font-size:1.15rem}
+h1, h2, h3 {letter-spacing:-.01em}
+.code pre {font-size:1rem}
+
+/* Larger sidebar and titles */
+#sidebar {font-size:1.3rem}
+#sidebar .name {font-size:1.6rem}
+.hero h1 {font-size:clamp(2.75rem, 7vw, 6rem)}
+.content h1 {font-size:clamp(3rem, 8.5vw, 7.5rem)}
